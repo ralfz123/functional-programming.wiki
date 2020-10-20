@@ -1,7 +1,10 @@
 _Welkom!_ 👋 [.](https://github.com/Netflix/Hystrix/wiki)
 
 **Debriefing**  
-Wij hebben van onze opdrachtgever [de Volkskrant](https://www.volkskrant.nl/) als opdracht gekregen 
+Wij hebben van onze opdrachtgever [de Volkskrant](https://www.volkskrant.nl/) de opdracht gekregen om onderzoek te doen naar inzichten in de datasets die we hebben gekregen van de Volkskrant. Deze (open) datasets zijn datasets die informatie bevatten over het parkeren van voertuigen (auto's) in gemeentes en steden. Uit die datasets haal ik dus interessante 
+
+
+*jezelf vragen stellen om een interesante vraagstuk te creeren. Dit is een manier om richting te geven.
 
 ________
 Na de ochtend-talks van Xander van Uffelen en Joris Tieleman van de Volkskrant hebben wij 37 (open) datasets toegereikt gekregen waaruit wij bijzondere inzichten kunnen halen en mee kunnen nemen in onze ontwikkeling naar de eindopdracht.
