@@ -1,3 +1,5 @@
 ## Opdracht
-Wij hebben van onze opdrachtgever [de Volkskrant](https://www.volkskrant.nl/) de opdracht gekregen om onderzoek te doen naar inzichten in de datasets die we hebben gekregen van de Volkskrant. Deze (open) datasets zijn datasets die informatie bevatten over het parkeren van voertuigen (auto's) in gemeentes en steden. Uit die datasets haal ik dus interessante ......
-## Verwachting
+Wij hebben van onze opdrachtgever [de Volkskrant](https://www.volkskrant.nl/) de opdracht gekregen om onderzoek te doen naar inzichten in de datasets die we hebben gekregen van de Volkskrant. De journalisten van de Volkskrant zijn op zoek naar veranderingen waarover zij kunnen gaan schrijven in nieuwe artikelen. De (open) datasets van de [RDW](https://www.rdw.nl/) zijn datasets die informatie bevatten over het parkeren van voertuigen (auto's) in gemeentes en steden in heel Nederland. Het is aan mij om interessante inzichten te vinden voor de journalisten.
+
+## Workflow
+Mijn manier van werken is als volgt. Eerst ga ik inzichten verzamelen. Dan ga ik de data daarvan opschonen en transformeren dat het data wordt die leesbaar en toegankelijk is. Vervolgens leg ik alle data naast elkaar en ga ik op zoek naar verbanden/relaties. Uiteindelijk combineer ik dan die data, zodat ik daar gemakkelijker mee te werk kan gaan.
