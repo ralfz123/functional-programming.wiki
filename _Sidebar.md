@@ -9,11 +9,11 @@ ___
 ___
 **Week 2**
 - [Functional Patterns](https://github.com/ralfz123/functional-programming/wiki/Functional-Patterns)
-- [Debriefing](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
-- [Debriefing](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
+- [-](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
+- [-](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
 
 ___
 **Week 3**
-- [Debriefing](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
-- [Debriefing](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
-- [Debriefing](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
+- [-](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
+- [-](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
+- [-](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
