@@ -1,6 +1,9 @@
-_Welkom!_ 👋
+_Welkom!_ 👋 [.](https://github.com/Netflix/Hystrix/wiki)
 
+**Debriefing**  
+Wij hebben van onze opdrachtgever [de Volkskrant](https://www.volkskrant.nl/) als opdracht gekregen 
 
+________
 Na de ochtend-talks van Xander van Uffelen en Joris Tieleman van de Volkskrant hebben wij 37 (open) datasets toegereikt gekregen waaruit wij bijzondere inzichten kunnen halen en mee kunnen nemen in onze ontwikkeling naar de eindopdracht.
 
 **De eerste inzichten zijn:**
@@ -14,3 +17,4 @@ Na de ochtend-talks van Xander van Uffelen en Joris Tieleman van de Volkskrant h
 - Er zijn in sommige datasets ratelimiters aanwezig waardoor je een verkeerd beeld kan krijgen van de data
 - Sommige datasets bevatten dynamische data, oftewel; ze zijn steeds up-to-date.
 - ...
+________
