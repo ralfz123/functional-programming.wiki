@@ -1,1 +1,0 @@
-[Indeling Wiki](https://github.com/Netflix/Hystrix/wiki)
