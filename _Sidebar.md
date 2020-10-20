@@ -1,7 +1,7 @@
 - [**Home**](https://github.com/ralfz123/functional-programming/wiki)
 ___
 **Week 1**
-- [_Debriefing_](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
+- [Debriefing](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
 - [_Eerste inzichten_](https://github.com/ralfz123/functional-programming/wiki/Eerste-inzichten)
 - [_Clean Data_](https://github.com/ralfz123/functional-programming/wiki/Clean-data)
 - [_Transform Data_](https://github.com/ralfz123/functional-programming/wiki/Transform-data)
