@@ -13,6 +13,9 @@ ___
 Ik ben na het college van Laurens op 21/10/2020 zelf aan de slag gegaan met het opschonen van de data. Er zijn 2 manieren om een nieuw array te maken. Manier 1 is de 'handmatige map'. Dat is eigenlijk veel code die elke stapje duidelijk langsgaat. Dit is vrij toegankelijk voor een beginner, omdat je dan zo stapsgewijs de code schrijft.
 
 ```javascript
+
+let kolomNaam = "grootteSlaapkamer" // create a column name that is equal to the question in the survey
+
 function getAnswersForQuestion(answers, question) { 
    let answersForQuestion=[]
    for (answer of answers){ // loop for each of the values of the column name
@@ -26,6 +29,8 @@ function getAnswersForQuestion(answers, question) {
 Naarmate je meer code-bekwaam bent, kan je de manier 2 toepassen. Dit is de `map` methode. Deze code is een stuk eenvoudiger te schrijven en functioneert eigenlijk hetzelfde als manier 1. 
 
 ```javascript
+let kolomNaam = "grootteSlaapkamer" // create a column name that is equal to the question in the survey
+
 function getAnswersForQuestion(answers, question) { 
     return answers.map(answer => answer[question]) // it takes the first parameter and transfers all answers from that one question (2nd parameters) in one new Array
 }
@@ -40,4 +45,14 @@ Hierna vond ik het wel moeilijk om deze data te zien in de console. Daarvoor heb
 console.log(getAnswersForQuestion(deData, kolomNaam)) 
 ```
 
-Hierdoor verscheen er een nieuw Array in de console.
+--
+
+Om `map` te gebruiken _zonder_ functie, dan kan je een variabele aanmaken en daarin `map` gebruiken. Dit heeft precies dezelfde uitkomst als wanneer je map in een functie gebruikt. Vervolgens `console.log` je deze variabele en komt de data in de console in je browser terecht:
+
+```javascript
+let kolomNaam = "grootteSlaapkamer" // create a column name that is equal to the question in the survey
+
+const uniqueAnswers = deData.map(answer => answer[kolomNaam])
+
+console.log("Unique answers are:", uniqueAnswers)
+```
