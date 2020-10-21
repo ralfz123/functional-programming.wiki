@@ -15,7 +15,7 @@ Ik ben na het college van Laurens op 21/10/2020 zelf aan de slag gegaan met het 
 ```javascript
 
 let kolomNaam = "grootteSlaapkamer" // create a column name that is equal to the question in the survey
-let lijstAntwoorden = getAnswersForQuestion(deData, kolomNaam)  // Hoisted invoked function with 2 parameters - deData refers to survey data
+let lijstAntwoorden = getAnswersForQuestion(myData, kolomNaam)  // Hoisted invoked function with 2 parameters - myData refers to survey data
 
 function getAnswersForQuestion(answers, question) { 
    let answersForQuestion=[]
@@ -31,7 +31,7 @@ Naarmate je meer code-bekwaam bent, kan je de manier 2 toepassen. Dit is de `map
 
 ```javascript
 let kolomNaam = "grootteSlaapkamer" // create a column name that is equal to the question in the survey
-let lijstAntwoorden = getAnswersForQuestion(deData, kolomNaam)  // Hoisted invoked function with 2 parameters - deData refers to survey data
+let lijstAntwoorden = getAnswersForQuestion(myData, kolomNaam)  // Hoisted invoked function with 2 parameters - myData refers to survey data
 
 function getAnswersForQuestion(answers, question) { 
     return answers.map(answer => answer[question]) // it takes the first parameter and transfers all answers from that one question (2nd parameters) in one new Array
@@ -48,7 +48,7 @@ Om `map` te gebruiken _zonder_ functie, dan kan je een variabele aanmaken en daa
 ```javascript
 let kolomNaam = "grootteSlaapkamer" // create a column name that is equal to the question in the survey
 
-const uniqueAnswers = deData.map(answer => answer[kolomNaam])
+const uniqueAnswers = myData.map(answer => answer[kolomNaam])
 
 console.log("Unique answers are:", uniqueAnswers)
 ```
