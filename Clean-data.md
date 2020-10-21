@@ -15,6 +15,7 @@ Ik ben na het college van Laurens op 21/10/2020 zelf aan de slag gegaan met het 
 ```javascript
 
 let kolomNaam = "grootteSlaapkamer" // create a column name that is equal to the question in the survey
+let lijstAntwoorden = getAnswersForQuestion(deData, kolomNaam)  // Hoisted invoked function with 2 parameters - deData refers to survey data
 
 function getAnswersForQuestion(answers, question) { 
    let answersForQuestion=[]
@@ -30,6 +31,7 @@ Naarmate je meer code-bekwaam bent, kan je de manier 2 toepassen. Dit is de `map
 
 ```javascript
 let kolomNaam = "grootteSlaapkamer" // create a column name that is equal to the question in the survey
+let lijstAntwoorden = getAnswersForQuestion(deData, kolomNaam)  // Hoisted invoked function with 2 parameters - deData refers to survey data
 
 function getAnswersForQuestion(answers, question) { 
     return answers.map(answer => answer[question]) // it takes the first parameter and transfers all answers from that one question (2nd parameters) in one new Array
@@ -38,12 +40,6 @@ function getAnswersForQuestion(answers, question) {
 
 Ik zat heel lang te twijfelen welke manier ik nou moest kiezen, maar ik ben toch voor de laatste (`map`) gegaan, omdat ik dat makkelijker schrijven vond omdat het veel minder code is. Overigens is het voor mij als developer als lezer duidelijker te lezen.
 
-
-Hierna vond ik het wel moeilijk om deze data te zien in de console. Daarvoor heb ik de functienaam in een `console.log` gezet en 2 parameters meegegeven:
-
-```javascript
-console.log(getAnswersForQuestion(deData, kolomNaam)) 
-```
 
 --
 
