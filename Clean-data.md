@@ -7,3 +7,37 @@ Ik vind het vrij moeilijk om al gelijk aan de slag te gaan met het importeren va
 Mijn beginstappen voor het opschonen van de data zijn eerst heel erg precies kijken wat voor data ik voor ogen heb. Daarna wil ik een keuze maken welke data ik ga gebruiken. Dan zal ik hier een plan voor schrijven en uitwerken.
 
 https://github.com/ManoukK/functional-programming/wiki/Data-opschonen
+
+___
+
+Ik ben na het college van Laurens op 21/10/2020 zelf aan de slag gegaan met het opschonen van de data. Er zijn 2 manieren om een nieuw array te maken. Manier 1 is de 'handmatige map'. Dat is eigenlijk veel code die elke stapje duidelijk langsgaat. Dit is vrij toegankelijk voor een beginner, omdat je dan zo stapsgewijs de code schrijft.
+
+```javascript
+function getAnswersForQuestion(answers, question) { 
+   let answersForQuestion=[]
+   for (answer of answers){ // loop for each of the values of the column name
+        answersForQuestion.push(answer[question])
+        }
+   return answersForQuestion //aray from answers for a specific question
+}
+```
+
+
+Naarmate je meer code-bekwaam bent, kan je de manier 2 toepassen. Dit is de `map` methode. Deze code is een stuk eenvoudiger te schrijven en functioneert eigenlijk hetzelfde als manier 1. 
+
+```javascript
+function getAnswersForQuestion(answers, question) { 
+    return answers.map(answer => answer[question]) // it takes the first parameter and transfers all answers from that one question (2nd parameters) in one new Array
+}
+```
+
+Ik zat heel lang te twijfelen welke manier ik nou moest kiezen, maar ik ben toch voor de laatste (`map`) gegaan, omdat ik dat makkelijker schrijven vond omdat het veel minder code is. Overigens is het voor mij als developer als lezer duidelijker te lezen.
+
+
+Hierna vond ik het wel moeilijk om deze data te zien in de console. Daarvoor heb ik de functienaam in een `console.log` gezet en 2 parameters meegegeven:
+
+```javascript
+console.log(getAnswersForQuestion(deData, kolomNaam)) 
+```
+
+Hierdoor verscheen er een nieuw Array in de console.
