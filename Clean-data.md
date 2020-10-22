@@ -58,12 +58,24 @@ ___
 
 ### Filter namen op correcte entry
 Ik ben nu bezig met het filteren van alle namen op correcte invoer. Daarmee wil ik zeggen dat alle namen die zijn ingevoerd correct zijn en alle andere antwoorden incorrect. Incorrecte antwoorden luiden als: ```" "```, ``` "-" ```, ``` "/" ```, ```"nvt"``` etc. Op het moment dat iemand niks heeft ingevuld, dan kan dat zijn omdat hij het antwoord niet weet of om een andere reden. In ieder geval, dit soort antwoorden wil ik uit de namenlijst halen, omdat dit geen valide waardes zijn.
-Aan de hand van de [video](https://youtu.be/HB1ZC7czKRs?t=949) van Wes Bos (SO naar Wes Bos) over Javascript Array methods, heb ik de methodes ```map``` en ```filter``` gebruikt. Op deze manier maak ik een nieuw array aan met `map` en vervolgens ga ik met `filter` de juiste data eruit 'pikken'. Daarbij gebruik ik ook de methode `.includes()`.
+Aan de hand van de [video](https://youtu.be/HB1ZC7czKRs?t=949) van Wes Bos (SO naar Wes Bos) over Javascript Array methods, heb ik de methodes ```map``` en ```filter``` gebruikt. Op deze manier maak ik een nieuw array aan met `map` en vervolgens ga ik met `filter` de juiste data eruit 'pikken'.
 
 ```javascript
-...code...
-```
+// Filter 'naamAnderGeslacht' in 1 new filtered Array (without incorrect answers)
+let anderGeslachtNaam = 'naamAnderGeslacht';
+let allNames = myData.map((name) => name[anderGeslachtNaam]); // Makes new Array, of all names
+console.log('Alle namen zijn', allNames); // List of ALL names
+
+// This function gives a filtered list of names 
+let filteredNames = allNames.filter(function (name) {
+	return name != '-' && name != '/' && name != '' && name != 'geen' && name != 'nvt' && name.indexOf(' ') < 1; // https://stackoverflow.com/q/17616624 - Checks if there are 1 or more whitespaces
+});
+console.log('Gefilterde namen zijn', filteredNames); // List of FILTERED names```
 
 En dan zie ik ook antwoorden die meer dan 1 woord bevatten. Dit zijn de antwoorden die luiden als `"Weet ik niet"`, `"Geen idee"` etc. Dit zijn dus incorrecte antwoorden, want de vraag is welke naam zou je hebben als je van het andere geslacht zou zijn. Dan wordt er een antwoord verwacht die bestaat uit 1 woord (de naam). Op het moment dat er meerdere woorden gebruikt zijn, zal dit dus geen correct antwoord zijn en daarom wil ik deze antwoorden eruit hebben.
 
-Ik ben bezig geweest met de `filter()` methode, maar ik kwam er niet echt lekker uit. Toen heb ik [Chelsea](https://github.com/chelseadoeleman) gevraagd om mij te helpen en zij kwam met het idee om Regex te gebruiken. Ik was hier totaal niet bekend mee en heb hier onderzoek naar gedaan...
+Ik ben bezig geweest met de `filter()` methode, maar ik kwam er niet echt lekker uit. Toen heb ik [Chelsea](https://github.com/chelseadoeleman) gevraagd om mij te helpen en zij kwam met het idee om Regex te gebruiken. Ik was hier totaal niet bekend mee en heb hier onderzoek naar gedaan, maar het is me niet gelukt om Regex toe te passen, omdat ik een snellere en makkelijkere code vond:
+```javascript
+name.indexOf(' ') < 1
+```
+Dit stukje code zoekt naar witruimtes in strings en kijkt of er minder dan 1 witruimtes (oftwewel: geen) zijn gebruikt. Op deze manier worden alle incorrecte antwoorden eruit gefilterd en komt er een mooie gefilterde lijst uitzetten.
