@@ -56,7 +56,7 @@ console.log("Unique answers are:", uniqueAnswers)
 
 ___
 
-### Filter namen op correcte entry
+### Filter een lijst met correct ingevoerde namen (zonder viezigheid)
 Ik ben nu bezig met het filteren van alle namen op correcte invoer. Daarmee wil ik zeggen dat alle namen die zijn ingevoerd correct zijn en alle andere antwoorden incorrect. Incorrecte antwoorden luiden als: ```" "```, ``` "-" ```, ``` "/" ```, ```"nvt"``` etc. Op het moment dat iemand niks heeft ingevuld, dan kan dat zijn omdat hij het antwoord niet weet of om een andere reden. In ieder geval, dit soort antwoorden wil ik uit de namenlijst halen, omdat dit geen valide waardes zijn.
 Aan de hand van de [video](https://youtu.be/HB1ZC7czKRs?t=949) van Wes Bos (SO naar Wes Bos) over Javascript Array methods, heb ik de methodes ```map``` en ```filter``` gebruikt. Op deze manier maak ik een nieuw array aan met `map` en vervolgens ga ik met `filter` de juiste data eruit 'pikken'.
 
