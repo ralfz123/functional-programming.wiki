@@ -15,3 +15,5 @@ ___
 - Waarom zijn er niet meer elektrische oplaadpunten bij parkeerplaatsen (buiten het centrum)?
 - Hoezo mogen er op zo'n parkeerterrein alleen elektrische auto's staan?
 - Moeten elektrische bestuurders een hele rit rijden om hun auto te parkeren en tegelijkertijd ook op te laden?
+
+Ik ben wel van plan om deze onderzoeksvraag uit te werken. Wat ik daarvoor nodig heb, is wel de locatie data van de parkeerterreinen. Die staat in (long, lat) vermeld in de GEO-datasets.
