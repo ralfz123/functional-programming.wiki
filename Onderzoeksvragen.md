@@ -4,4 +4,5 @@ Voor het onderzoek is het verstandig en noodzakelijk om onderzoeksvragen op te s
 
 ### Onderzoeksvragen
 - Waarom...?
-- Waarom...?
+- Hoezo...?
+- Op welke manier...?
