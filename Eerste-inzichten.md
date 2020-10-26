@@ -9,7 +9,7 @@ Na de ochtend-talks van Xander van Uffelen en Joris Tieleman van de Volkskrant h
 
 ___
 **Interessante vragen**
-- Hoe is het daar in Amsterdam met elektrische auto's en parkeerplekken voor hun?
+- Hoe is het daar in Amsterdam met elektrische auto's en parkeerplekken voor hun?  
 --> Is er überhaupt wel ruimte voor mensen met elektrische auto's om te parkeren èn te opladen? Ik kan me goed voorstellen als je in een niet-populair gebied van Amsterdam woont, dat je minstens een kwartier moet rijden om je auto te parkeren en tegelijkertijd op te laden. Dit zal ik onderzoeken aan de hand van de datasets.
 
 **Handig om te weten en dat interessant is voor sommige data:**
