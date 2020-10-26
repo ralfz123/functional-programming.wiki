@@ -16,4 +16,4 @@ ___
 - Hoezo mogen er op zo'n parkeerterrein alleen elektrische auto's staan?
 - Moeten elektrische bestuurders een hele rit rijden om hun auto te parkeren en tegelijkertijd ook op te laden?
 
-Ik ben wel van plan om deze onderzoeksvraag uit te werken. Wat ik daarvoor nodig heb, is wel de locatie data van de parkeerterreinen. Die staat in (long, lat) vermeld in de GEO-datasets.
+Ik ben wel van plan om deze onderzoeksvraag uit te werken. Wat ik daarvoor nodig heb, is wel de locatie data van de parkeerterreinen. Die staat in (long, lat) vermeld in de GEO-datasets. De geo-data van de parkeerplaatsen [hier](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7) te vinden.
