@@ -21,3 +21,4 @@ Ik ben wel van plan om deze onderzoeksvraag uit te werken. Wat ik daarvoor nodig
 
 ## Datasets
 - [Gebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIED/adw6-9hsg/data)
+- [long, lat](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34)
