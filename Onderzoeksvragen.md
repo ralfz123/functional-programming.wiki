@@ -18,3 +18,6 @@ ___
 - Hoe duur is het voor elektrische bestuurders?
 
 Ik ben wel van plan om deze onderzoeksvraag uit te werken. Wat ik daarvoor nodig heb, is wel de locatie data van de parkeerterreinen. Die staat in (long, lat) vermeld in de GEO-datasets. De geo-data van de parkeerplaatsen [hier](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7) te vinden.
+
+## Datasets
+- [Gebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIED/adw6-9hsg/data)
