@@ -1,4 +1,4 @@
-**## Filter of Cleaning data?!?!**
+**## Clean + Filter data**
 
 Hoe ga ik dat bouwen? welke stappen/workflow ga ik toepassen?
 
@@ -81,3 +81,19 @@ Ik ben bezig geweest met de `filter()` methode, maar ik kwam er niet echt lekker
 name.indexOf(' ') < 1
 ```
 Dit stukje code zoekt naar witruimtes in strings en kijkt of er minder dan 1 witruimtes (oftwewel: geen) zijn gebruikt. Op deze manier worden alle incorrecte antwoorden eruit gefilterd en komt er een mooie gefilterde lijst uitzetten.
+
+____
+
+Na een gesprek op 23/10/2020 te hebben gehad met Laurens, ben ik erachter gekomen dat het handiger is om **niet** de incorrecte antwoorden eruit te filteren, maar juist te transformeren naar `null`. De betekenis hiervan is dat dit element moedwillig is weggelaten. De reden dat ik het dus transform en laat staan is omdat ik dan de data-rows behoud. Dat is alleen maar fijn, anders filter ik gelijk de hele data-row weg en dat is zonde. Ik heb het opgelost met de [ternary operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator) en dat bevalt mij erg goed, omdat het lekker overzichtelijk en fijn werken is.
+
+```javascript
+filteredNames = allNames.map(function (name) {
+    return name == '-' ? null :
+	   name == '/' ? null :
+           name == '' ? null :
+	   name == 'geen' ? null :
+	   name == 'nvt' ? null :
+	   name.indexOf(' ') > 0 ? null :
+	   name;
+});
+```
