@@ -88,7 +88,7 @@ Na een gesprek op 23/10/2020 te hebben gehad met Laurens, ben ik erachter gekome
 
 ```javascript
 let filteredNames = allNames.map(function (name) {
-	return name == '-' ? null :
+	    return name == '-' ? null :
 		   name == '/' ? null :
 		   name == '' ? null :
 		   name == 'geen' ? null :
