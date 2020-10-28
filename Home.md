@@ -8,3 +8,5 @@ Welkom! 👋
 * Hoe je proces eruit zag en **wat je geleerd hebt**
 * Welke vragen jij bij de dataset van de VK stelt, welke verkenningen je al gedaan hebt.
 * Readme
+
+[goed voorbeeld voor wiki](https://github.com/Jelmerovereem/functional-programming/wiki/Concept-&-research-questions)
