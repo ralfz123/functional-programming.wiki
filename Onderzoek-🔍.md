@@ -33,7 +33,7 @@ Goede vragen! "Welke pekken kan je het best je dure auto zetten als we kijken na
 - Hoe duur is het voor elektrische bestuurders?
 - Waar is het 'ideaal' om als elektrische bestuurder te wonen? (werk/Zuid-as, centrum, inbraken, criminaliteit)
 
-assumpties bij deelvragen
+### assumpties bij deelvragen
 
 ## Data
 Hier staan welke data(variabelen) uit welke datasets ik ga gebruiken en waarom.
