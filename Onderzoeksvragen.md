@@ -2,7 +2,7 @@ Voor het onderzoek is het verstandig en noodzakelijk om onderzoeksvragen op te s
 ___
 
 ### Onderzoeksvragen
-1. Hoe is het parkeren voor elektrische auto's in de stad in vergelijking met avondtijden (en de misschien komende 'avondklok' #corona)?
+1. Hoe is het parkeren voor elektrische auto's in de stad met betrekking tot vergelijking met avondtijden (en de misschien komende 'avondklok' #corona)?
 
 2. Welke pekken kan je het best je dure auto zetten als we kijken naar de criminaliteitscijfers?
 3. Is deze parkeerplaats toegankelijk voor mensen met rolstoel en moeten zij dan meer of minder betalen?
