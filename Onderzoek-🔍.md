@@ -7,7 +7,7 @@ ___
 2. Welke pekken kan je het best je dure auto zetten als we kijken naar de criminaliteitscijfers?
 3. Is deze parkeerplaats toegankelijk voor mensen met rolstoel en moeten zij dan meer of minder betalen?
 
-
+**gekozen onderzoeksvragen**
 ## Assumpties bij onderzoeksvragen
 1. Ik denk dat het voor bestuurders van elektrische auto's in de stad het erg moeilijk wordt gemaakt. Ik denk dat als je meer in het centrum woont, dat je dan meer parkeergebieden hebt met oplaadpunten dan dat je verder van het centrum vandaan woont. En in de avond zal het drukker op de parkeergebieden **voor elektrische bestuurders** zijn, omdat dan iedereen zijn auto wil opladen.
 
@@ -25,6 +25,7 @@ Goede vragen! "Welke pekken kan je het best je dure auto zetten als we kijken na
 - Hoe duur is het voor elektrische bestuurders?
 - Waar is het 'ideaal' om als elektrische bestuurder te wonen? (werk/Zuid-as, centrum, inbraken, criminaliteit)
 
+assumpties bij deelvragen
 
 ## Data
 Hier staan welke data(variabelen) uit welke datasets ik ga gebruiken en waarom.
