@@ -1,6 +1,12 @@
 Voor het onderzoek is het verstandig en noodzakelijk om onderzoeksvragen op te stellen, zodat ik mijn vraagstuk kan uitbreiden en interessante vragen kan stellen hier naar.
 ___
 
+Ik heb met mijn Support Group een mindmap gemaakt om erachter te komen wat er bij het thema komt kijken.
+
+Verder hebben we ook een mindmap gemaakt over welke stakeholders er zijn.
+
+[Bron Mindmap](https://miro.com/app/board/o9J_khFm3KE=/)
+
 ### Onderzoeksvragen
 1. Hoe is het parkeren voor elektrische auto's in de stad met betrekking tot avondtijden (en de misschien komende 'avondklok' #corona)? / Wat is de ideale plek in de stad om te wonen als bestuurder van een elektrische auto? / Hoe ziet de parkeermogelijkheid voor elek. autos in Nl eruit.
 
@@ -9,7 +15,9 @@ ___
 
 **gekozen onderzoeksvragen**
 ## Assumpties bij onderzoeksvragen
-1. Ik denk dat het voor bestuurders van elektrische auto's in de stad het erg moeilijk wordt gemaakt. Ik denk dat als je meer in het centrum woont, dat je dan meer parkeergebieden hebt met oplaadpunten dan dat je verder van het centrum vandaan woont. En in de avond zal het drukker op de parkeergebieden **voor elektrische bestuurders** zijn, omdat dan iedereen zijn auto wil opladen.
+1. Ik denk dat het voor bestuurders van elektrische auto's in de stad het erg moeilijk wordt gemaakt. Ik denk dat als je meer in het centrum woont, dat je dan meer parkeergebieden hebt met oplaadpunten dan dat je verder van het centrum vandaan woont.
+
+In de avond zal het drukker op de parkeergebieden **voor elektrische bestuurders** zijn, omdat dan iedereen zijn auto wil opladen.
 
 ### Feedback van [Laurens](https://github.com/Razpudding) op de onderzoeksvragen:
 Goede vragen! "Welke pekken kan je het best je dure auto zetten als we kijken naar de criminaliteitscijfers?" is wel tricky hoor. Paar punten: 1. Misschien worden dure auto's sowieso meer gejat dus als je die bij elkaar zet... 2. Dure auto's zijn vaker tegen diefstal verzekerd dan goedkope dus vooral mensen met goedkope auto's zijn bang dat ie gestolen wordt. 3. In wijken waar dure auto's staan is de criminaliteit vaak lager door allerlei socio-economische effecten (bijv. als je rijk genoeg bent om een dure auto te rijden hoef je wss niet te stelen om aan geld voor eten te komen)
