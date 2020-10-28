@@ -41,7 +41,7 @@ _____
 _____
 ### [GEOMETRIE GEBIED](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7) (Stan)
 
-Voor locatie van parkeergarages die je wilt linken via AreaId kun je deze gebruiken
+Voor locatie van parkeergarages die je wil vinden, AreaId is dan je beste vriend. Stan heeft hiervoor code geschreven om de locatie van de parkeergebieden te krijgen.
 
 
 - `areageometryastext` - [Socrata](https://dev.socrata.com/foundry/opendata.rdw.nl/nsk3-v9n7) Dit is de omschrijving van het parkeergebied mbv geometrische elementen. Dit heb ik nodig voor de locatieaanduiding.  
@@ -53,3 +53,6 @@ _____
 ____
 
 - Open en sluittijden parkeergebied.
+- Wat kost het per uur/dag/week/maand/jaar?
+- Abonnement?
+- Tijdperiode reserveren?
