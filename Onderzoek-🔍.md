@@ -51,8 +51,12 @@ _____
 - `ChargingPointCapacity` - Dit geeft het aantal plaatsen binnen een parkeergebied aan dat is voorzien van een oplaadpunt voor elektrische voertuigen. Dit heb ik nodig om erachter te komen welke parkeergebieden de meeste hebben.  
 
 ____
-
+Data die ik nodig heb en nog moet opzoeken in de datasets:
 - Open en sluittijden parkeergebied.
 - Wat kost het per uur/dag/week/maand/jaar?
 - Abonnement?
 - Tijdperiode reserveren?
+____
+
+## Schets
+Hier komt de schets van hoe ik mijn visualisatie wil weergeven.
