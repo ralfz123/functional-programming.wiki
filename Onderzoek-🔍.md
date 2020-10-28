@@ -1,11 +1,11 @@
 Voor het onderzoek is het verstandig en noodzakelijk om onderzoeksvragen op te stellen, zodat ik mijn vraagstuk kan uitbreiden en interessante vragen kan stellen hier naar.
 ___
 
-Ik heb met mijn Support Group een mindmap gemaakt om erachter te komen wat er bij het thema komt kijken.
+Ik heb met mijn Support Group een mindmap gemaakt om erachter te komen wat er bij het thema komt kijken.  
 ![mindmap-1](img/mindmap-1.jpg)
-Verder hebben we ook een mindmap gemaakt over welke stakeholders er zijn. Nice.
+Verder hebben we ook een mindmap gemaakt over welke stakeholders er zijn.  
 ![mindmap-2](img/mindmap-2.jpg)
-[Bron Mindmap](https://miro.com/app/board/o9J_khFm3KE=/)
+[_Bron Mindmap_](https://miro.com/app/board/o9J_khFm3KE=/)
 
 ### Onderzoeksvragen
 1. Hoe is het parkeren voor elektrische auto's in de stad met betrekking tot avondtijden (en de misschien komende 'avondklok' #corona)? / Wat is de ideale plek in de stad om te wonen als bestuurder van een elektrische auto? / Hoe ziet de parkeermogelijkheid voor elek. autos in Nl eruit.
