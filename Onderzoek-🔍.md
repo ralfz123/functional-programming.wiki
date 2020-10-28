@@ -3,7 +3,7 @@ ___
 
 Ik heb met mijn Support Group een mindmap gemaakt om erachter te komen wat er bij het thema komt kijken.
 ![mindmap-1](img/mindmap-1.jpg)
-Verder hebben we ook een mindmap gemaakt over welke stakeholders er zijn.
+Verder hebben we ook een mindmap gemaakt over welke stakeholders er zijn. Nice.
 ![mindmap-2](img/mindmap-2.jpg)
 [Bron Mindmap](https://miro.com/app/board/o9J_khFm3KE=/)
 
