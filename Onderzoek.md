@@ -30,3 +30,4 @@ Ik ben wel van plan om deze onderzoeksvraag uit te werken. Wat ik daarvoor nodig
 
 - Hoe is het parkeren voor elektrische auto's in de stad met betrekking tot vergelijking met avondtijden (en de misschien komende 'avondklok' #corona)?
 - Waar is het 'ideaal' om als elektrische bestuurder te wonen?
+**Wat is de ideale plek in de stad om te wonen als bestuurder van een elektrische auto?**
