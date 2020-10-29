@@ -3,6 +3,7 @@ ___
 **Week 1**
 - [Debriefing](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
 - [_Eerste inzichten_](https://github.com/ralfz123/functional-programming/wiki/Eerste-inzichten)
+- [Functional Patterns]()
 - [_Clean Data_](https://github.com/ralfz123/functional-programming/wiki/Clean-data)
 - [_Transform Data_](https://github.com/ralfz123/functional-programming/wiki/Transform-data)
 
