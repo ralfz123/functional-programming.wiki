@@ -4,4 +4,4 @@ Deze patterns zijn erg handig om data mee op te schonen en te filteren. Ze kunne
 
 Ik heb `.map()` en `.filter()` [hier](https://github.com/ralfz123/functional-programming/wiki/Clean-data) gebruikt.
 
-Het transformeren van data heb ik hier gebruikt.
+Het transformeren van data heb ik [hier](https://github.com/ralfz123/functional-programming/wiki/Clean-data#transform-data) gebruikt.
