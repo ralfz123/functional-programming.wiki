@@ -14,10 +14,5 @@ ___
 - [_Onderzoek_](https://github.com/ralfz123/functional-programming/wiki/Onderzoek-%F0%9F%94%8D)
 - [_Feedback_]()
 ___
-**Week 3 - Frontend-Data**
-- [-](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
-- [-](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
-- [-](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
-
 **Bonus**
 - [Feedback 👥](https://github.com/ralfz123/functional-programming/wiki/Feedback-%F0%9F%91%A5)
