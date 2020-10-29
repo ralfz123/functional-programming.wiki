@@ -18,3 +18,6 @@ ___
 - [-](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
 - [-](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
 - [-](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
+
+**Bonus**
+- [Feedback 👥](https://github.com/ralfz123/functional-programming/wiki/Feedback-%F0%9F%91%A5)
