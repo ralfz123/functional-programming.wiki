@@ -1,5 +1,8 @@
 Welkom! 👋
 
+# issues maken van de feedback
+
+
 * Dat je je eigen code kan uitleggen. 
 * Dat je map en filter zelf kan toepassen 
 * Dat je een kolom hebt geprobeerd op te schonen
