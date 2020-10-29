@@ -5,8 +5,6 @@ ___
 - [_Eerste inzichten_](https://github.com/ralfz123/functional-programming/wiki/Eerste-inzichten)
 - [_Wat is Functional Programming?_](https://github.com/ralfz123/functional-programming/wiki/Wat-is-Functional-Programming%3F)
 - [_Functional Patterns_](https://github.com/ralfz123/functional-programming/wiki/Functional-Patterns)
-- [_Clean Data_](https://github.com/ralfz123/functional-programming/wiki/Clean-data)
-- [_Transform Data_](https://github.com/ralfz123/functional-programming/wiki/Transform-data)
 
 ___
 **Week 2**
