@@ -27,19 +27,19 @@ Ik ben er zeker van dat mijn keuze uitgaat naar onderzoeksvraag nummer 1. Waarom
 - In de avond zal het drukker op de parkeergebieden **voor elektrische bestuurders** zijn, omdat dan iedereen zijn auto wil opladen.
 ___
 ## Deelvragen bij onderzoeksvraag 1
-1. Is het druk in de parkeergebieden?
+1. Is het druk in de parkeergebieden?  
     _Mijn assumptie is dat het erg druk kan zijn, vooral op feestdagen en weekenden._
-2. Is het 's avonds drukker dan overdag in de parkeergebieden?
+2. Is het 's avonds drukker dan overdag in de parkeergebieden?  
     _Mijn assumptie is dat er een bepaald balans qua drukte is tussen overdag en 's avonds. Overdag werken er mensen (nu vooral thuis #corona) en 's avonds zijn de meeste mensen thuis._
-3. Is het mogelijk om een parkeerplek te reserveren?
+3. Is het mogelijk om een parkeerplek te reserveren?  
     _Mijn assumptie is dat er abonnementen bestaan op parkeergebieden en dat je daardoor wel voorrang hebt om ergens te parkeren._
-4. Is er een maximum tijd dat je op een parkeerplek mag staan (parkeertijden i.v.m. auto opgeladen)?
+4. Is er een maximum tijd dat je op een parkeerplek mag staan (parkeertijden i.v.m. auto opgeladen)?  
     _Mijn assumptie is dat je oneindig lang in een parkeergebied mag staan, maar dat er wel openings- en sluitingstijden zijn van een parkeergebied._
-5. Waarom zijn er niet meerdere elektrische oplaadpunten bij parkeerplaatsen (buiten het centrum)?
+5. Waarom zijn er niet meerdere elektrische oplaadpunten bij parkeerplaatsen (buiten het centrum)?  
     _Mijn assumptie is dat er daar te weinig animo voor is (omdat nog niet veel mensen een elektrische auto hebben)._
-6. Hoezo mogen er op zo'n parkeerterrein alleen elektrische auto's staan?
+6. Hoezo mogen er op zo'n parkeerterrein alleen elektrische auto's staan?  
     _Mijn assumptie is dat er parkeergebieden bestaan die alleen bestemd zijn voor elektrische auto's._
-7. Hoe duur is het voor elektrische auto's om te parkeren?
+7. Hoe duur is het voor elektrische auto's om te parkeren?  
     _Mijn assumptie is dat het even duur parkeren is voor zowel elektrische auto's als voor normale auto's. Dit ligt er trouwens wel aan waar je parkeert._
 _____
 
