@@ -42,8 +42,6 @@ function getAnswersForQuestion(answers, question) {
 Ik zat heel lang te twijfelen welke manier ik nou moest kiezen, maar ik ben toch voor de laatste (`map`) gegaan, omdat ik dat makkelijker schrijven vond omdat het veel minder code is. Overigens is het voor mij als developer als lezer duidelijker te lezen.
 
 
---
-
 Om `map` te gebruiken _zonder_ functie, dan kan je een variabele aanmaken en daarin `map` gebruiken. Dit heeft precies dezelfde uitkomst als wanneer je map in een functie gebruikt. Vervolgens `console.log` je deze variabele en komt de data in de console in je browser terecht:
 
 ```javascript
@@ -84,6 +82,7 @@ Dit stukje code zoekt naar witruimtes in strings en kijkt of er minder dan 1 wit
 
 ____
 
+### Transform data
 Na een gesprek op 23/10/2020 te hebben gehad met Laurens, ben ik erachter gekomen dat het handiger is om **niet** de incorrecte antwoorden eruit te filteren, maar juist te transformeren naar `null`. De betekenis hiervan is dat dit element moedwillig is weggelaten. De reden dat ik het dus transform en laat staan is omdat ik dan de data-rows behoud. Dat is alleen maar fijn, anders filter ik gelijk de hele data-row weg en dat is zonde. Ik heb het opgelost met de [ternary operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator) en dat bevalt mij erg goed, omdat het lekker overzichtelijk en fijn werken is.
 
 ```javascript
