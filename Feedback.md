@@ -19,6 +19,6 @@ Door [deze feedback](https://github.com/RowinRuizendaal/functional-programming/i
 - Inzichten zien en aangeven
 
 **Feedback gehad van** _Rowin Ruizendaal en David van Rumpt_  
-- De [feedback van Rowin](https://github.com/ralfz123/functional-programming/issues/3) heeft mij erg geholpen om v
+- De [feedback van Rowin](https://github.com/ralfz123/functional-programming/issues/5) heeft mij erg geholpen om v
 
-- De [feedback van David](https://github.com/ralfz123/functional-programming/issues/3) heeft mij erg geholpen om v
+- De [feedback van David](https://github.com/ralfz123/functional-programming/issues/4) heeft mij erg geholpen om v
