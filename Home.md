@@ -13,6 +13,9 @@ Welkom! 👋
 * **Data is described properly, you are just missing that you are doing with invalid and empty values**
 * **Data cleaning is documented, the transform data process is there but it is currently empty, assuming you need time :)**
 * **Functional patterns that are being used is missing in the documentation**
+* **Debriefing concreter (daaf)**
+* **Home --> intro schrijven**
+* **Readme: opdracht beter omschrijven voor random reader**
 
 
 [goed voorbeeld voor wiki](https://github.com/Jelmerovereem/functional-programming/wiki/Concept-&-research-questions)
