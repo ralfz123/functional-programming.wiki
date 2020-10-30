@@ -76,8 +76,9 @@ Data die ik nodig heb en nog moet opzoeken in de datasets:
 ____
 
 ## Schets
-Hier komt de schets van hoe ik mijn visualisatie wil weergeven.
+Dit is een eerste schets van hoe ik het ongeveer wil hebben. Het is een soort kaart van Amsterdam met daarin allerlei interactieve datavisualisaties. Misschien komen er ook nog [Symbol Maps](https://academy.datawrapper.de/article/114-how-to-create-a-symbol-map-in-datawrapper) in, zodat je bepaalde verhoudingen ziet van laadpalen in de stad.
 
+<img src="img/Schets-30-10-2020.jpg">
 
 https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKEERADRES/ygq4-hh5q/data
 
