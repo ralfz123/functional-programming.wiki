@@ -83,3 +83,9 @@ https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKEERADRES/ygq4-hh5q/data
 
 <!-- ### Feedback van [Laurens](https://github.com/Razpudding) op de onderzoeksvragen:
 Goede vragen! "Welke pekken kan je het best je dure auto zetten als we kijken naar de criminaliteitscijfers?" is wel tricky hoor. Paar punten: 1. Misschien worden dure auto's sowieso meer gejat dus als je die bij elkaar zet... 2. Dure auto's zijn vaker tegen diefstal verzekerd dan goedkope dus vooral mensen met goedkope auto's zijn bang dat ie gestolen wordt. 3. In wijken waar dure auto's staan is de criminaliteit vaak lager door allerlei socio-economische effecten (bijv. als je rijk genoeg bent om een dure auto te rijden hoef je wss niet te stelen om aan geld voor eten te komen) -->
+
+### Wat heb ik geleerd?
+Ik vond het een moeilijk en pittig project, omdat we in een razend tempo stof kregen uitgelegd. Echter vond ik het wel super interessant om alles aangeleerd te krijgen. Zo heb ik geleerd om:
+* Vieze, smerige en naughty data op te schonen, zodat je data overhoudt waar je wèl iets mee kan.
+* Vanuit een andere hoek te kijken naar de dataset en het onderwerp van de opdracht, en op basis daarvan een aantal sterke onderzoeksvragen bedenken.
+
