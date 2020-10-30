@@ -1,6 +1,9 @@
-Functional Programmming (ook wel FP) is het proces van het bouwen van software door pure functies samen te stellen. Hiermee kan je (web-)applicaties bouwen die erg functioneel kunnen zijn in allerlei contexten. Bovendien is FP een term en tegelijk omgeving waarin je als designer/developer denkt en codeert de termen van functies.
+**Functional Programmming** (ook wel FP) is het proces van het bouwen van software door pure functies samen te stellen. Hiermee kan je (web-)applicaties bouwen die erg functioneel kunnen zijn in allerlei contexten. Bovendien is FP een term en tegelijk omgeving waarin je als designer/developer denkt en codeert de termen van functies.
 
-#### Higher Order functions
+***
+
+
+### Higher Order functions
 Een Higher Order function is een functie dat een functie als een argument ontvangt of een functie terugstuurt als output (return functie). 
 
 Er zijn 3 soorten Higher Order Functions:
