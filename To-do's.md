@@ -1,5 +1,3 @@
-
-* Data cleaning is documented, the transform data process is there but it is currently empty, assuming you need time :)
 * Functional patterns that are being used is missing in the documentation
 * Debriefing concreter (daaf)
 * Home --> intro schrijven
