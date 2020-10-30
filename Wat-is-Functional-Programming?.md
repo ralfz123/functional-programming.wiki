@@ -40,7 +40,7 @@ Deze methode voert de callback-functie uit op elk lid van de aanroepende array, 
 
 1) De reducer-functie (callback) accepteert vier parameters; `accumulator`, `currentValue`, `currentIndex`, `sourceArray`.
 
-Als een `initialValue` is opgegeven, is de accumulator gelijk aan de `initialValue en is de `currentValue` gelijk aan het eerste element in de array.
+Als een `initialValue` is opgegeven, is de accumulator gelijk aan de `initialValue` en is de `currentValue` gelijk aan het eerste element in de array.
 
 Als er geen `initialValue` is opgegeven, is de accumulator gelijk aan het eerste element in de array en is de `currentValue` gelijk aan het tweede element in de array.
 
