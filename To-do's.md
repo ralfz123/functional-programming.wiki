@@ -1,11 +1,4 @@
-* Functional patterns that are being used is missing in the documentation
 * Debriefing concreter (daaf)
-* Home --> intro schrijven
-* Readme: opdracht beter omschrijven voor random reader
-* readme: deelvragen toevoegen
-* The image of the top mindmap is not very clear.
 * "Is het druk in de parkeergebieden?" Which areas do you mean?
-* Give a link to Stan his GitHub for example for the credits. Then people will know who "Stan" is ;)
-* Make sure you sketch your ideas clear for yourself. You've got great ideas so it could become something really nice.
 * rdw en survey map maken
 * Ingaan op Daaf ze fb
