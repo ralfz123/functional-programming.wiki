@@ -12,3 +12,4 @@
 * "Is het druk in de parkeergebieden?" Which areas do you mean?
 * Give a link to Stan his GitHub for example for the credits. Then people will know who "Stan" is ;)
 * Make sure you sketch your ideas clear for yourself. You've got great ideas so it could become something really nice.
+* rdw en survey map maken
