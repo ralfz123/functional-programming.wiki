@@ -1,4 +1,3 @@
-* Dat je kan uitleggen wat functioneel programmeren ia
 * Dat je kan laten zien aan welke FP principes jouw code voldoet
 * Hoe je proces eruit zag en **wat je geleerd hebt
 * Repo description is there I am just missing a few things what this project is and does etc. (template text atm)
