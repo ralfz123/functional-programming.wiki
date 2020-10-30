@@ -1,4 +1,3 @@
-* Hoe je proces eruit zag en **wat je geleerd hebt
 * Repo description is there I am just missing a few things what this project is and does etc. (template text atm)
 * The concept described in readme. The research question is in the readme, data to be used is in the readme, a **sketch** of data visualization (missing).
 * Data is described properly, you are just missing that you are doing with invalid and empty values ( voor andere programmeurs uileggen waarom sommmige entries bijvoorbeeld `null` zijn.
@@ -13,3 +12,4 @@
 * Give a link to Stan his GitHub for example for the credits. Then people will know who "Stan" is ;)
 * Make sure you sketch your ideas clear for yourself. You've got great ideas so it could become something really nice.
 * rdw en survey map maken
+* Ingaan op Daaf ze fb
