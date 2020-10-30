@@ -73,14 +73,15 @@ Data die ik nodig heb en nog moet opzoeken in de datasets:
 - Wat kost het per uur/dag/week/maand/jaar?
 - Abonnement?
 - Tijdperiode reserveren?
+
+Datasets die misschien nog handig zijn:
+* [PARKEERADRES](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKEERADRES/ygq4-hh5q/data)
 ____
 
 ## Schets
 Dit is een eerste schets van hoe ik het ongeveer wil hebben. Het is een soort kaart van Amsterdam met daarin allerlei interactieve datavisualisaties. Misschien komen er ook nog [Symbol Maps](https://academy.datawrapper.de/article/114-how-to-create-a-symbol-map-in-datawrapper) in, zodat je bepaalde verhoudingen ziet van laadpalen in de stad.
 
 <img src="img/schets_30-10-2020.jpg">
-
-https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKEERADRES/ygq4-hh5q/data
 
 <!-- ### Feedback van [Laurens](https://github.com/Razpudding) op de onderzoeksvragen:
 Goede vragen! "Welke pekken kan je het best je dure auto zetten als we kijken naar de criminaliteitscijfers?" is wel tricky hoor. Paar punten: 1. Misschien worden dure auto's sowieso meer gejat dus als je die bij elkaar zet... 2. Dure auto's zijn vaker tegen diefstal verzekerd dan goedkope dus vooral mensen met goedkope auto's zijn bang dat ie gestolen wordt. 3. In wijken waar dure auto's staan is de criminaliteit vaak lager door allerlei socio-economische effecten (bijv. als je rijk genoeg bent om een dure auto te rijden hoef je wss niet te stelen om aan geld voor eten te komen) -->
