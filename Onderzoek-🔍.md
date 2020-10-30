@@ -2,12 +2,14 @@ Voor het onderzoek is het verstandig en noodzakelijk om onderzoeksvragen op te s
 ___
 
 Ik heb met mijn Support Group een mindmap gemaakt om erachter te komen wat er bij het thema 'Auto in de stad' komt kijken.  
-![mindmap-1](img/mindmap-1.jpg)
+<img src="img/mindmap-1.jpg" alt="mindmap-1" width="1000px">
+<br />
 Verder hebben we ook een mindmap gemaakt over welke stakeholders er zijn.  
 
+<img src="img/mindmap-2.jpg" alt="mindmap-2" width="600px">
 
-![mindmap-2](img/mindmap-2.jpg)
 [_Bron Mindmap_](https://miro.com/app/board/o9J_khFm3KE=/)
+
 
 ## Onderzoeksvragen
 1. Hoe is het parkeren voor elektrische auto's in de stad met betrekking tot avondtijden (en de misschien komende 'avondklok' #corona)? / Wat is de ideale plek in de stad om te wonen als bestuurder van een elektrische auto? / Hoe ziet de parkeermogelijkheid voor elektrische autos in Nl eruit?
@@ -81,7 +83,7 @@ ____
 ## Schets
 Dit is een eerste schets van hoe ik het ongeveer wil hebben. Het is een soort kaart van Amsterdam met daarin allerlei interactieve datavisualisaties. Misschien komen er ook nog [Symbol Maps](https://academy.datawrapper.de/article/114-how-to-create-a-symbol-map-in-datawrapper) in, zodat je bepaalde verhoudingen ziet van laadpalen in de stad.
 
-<img src="img/schets_30-10-2020.jpg">
+<img src="img/sketch_v1.jpg" width="600px">
 
 <!-- ### Feedback van [Laurens](https://github.com/Razpudding) op de onderzoeksvragen:
 Goede vragen! "Welke pekken kan je het best je dure auto zetten als we kijken naar de criminaliteitscijfers?" is wel tricky hoor. Paar punten: 1. Misschien worden dure auto's sowieso meer gejat dus als je die bij elkaar zet... 2. Dure auto's zijn vaker tegen diefstal verzekerd dan goedkope dus vooral mensen met goedkope auto's zijn bang dat ie gestolen wordt. 3. In wijken waar dure auto's staan is de criminaliteit vaak lager door allerlei socio-economische effecten (bijv. als je rijk genoeg bent om een dure auto te rijden hoef je wss niet te stelen om aan geld voor eten te komen) -->
