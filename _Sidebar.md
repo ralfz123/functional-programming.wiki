@@ -13,4 +13,3 @@ ___
 ___
 **Bonus**
 - [Feedback 👥](https://github.com/ralfz123/functional-programming/wiki/Feedback-%F0%9F%91%A5)
-- [Wat heb ik geleerd](https://github.com/ralfz123/functional-programming/wiki/Wat-heb-ik-geleerd%3F)
