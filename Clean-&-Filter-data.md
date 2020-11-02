@@ -2,7 +2,9 @@ Ik vind het vrij moeilijk om al gelijk aan de slag te gaan met het importeren va
 
 Mijn beginstappen voor het opschonen van de data zijn eerst heel erg precies kijken wat voor data ik voor ogen heb. Daarna wil ik een keuze maken welke data ik ga gebruiken. Dan zal ik hier een plan voor schrijven en uitwerken.
 
-Tip: https://github.com/ManoukK/functional-programming/wiki/Data-opschonen
+<!--Tip: https://github.com/ManoukK/functional-programming/wiki/Data-opschonen-->
+
+Het is me helaas alleen gelukt om 1 kolom op te schonen van de surveydata, omdat er andere aspecten van het project ook even goed aandacht nodig hadden en wegens privé redenen.
 
 ## Map
 Ik ben na het college van Laurens op 21/10/2020 zelf aan de slag gegaan met het opschonen van de data. Er zijn 2 manieren om een nieuw array te maken. Manier 1 is de 'handmatige map'. Dat is eigenlijk veel code die elke stapje duidelijk langsgaat. Dit is vrij toegankelijk voor een beginner, omdat je dan zo stapsgewijs de code schrijft.
