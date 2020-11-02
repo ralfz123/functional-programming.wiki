@@ -1,6 +1,3 @@
-Voor het onderzoek is het verstandig en noodzakelijk om onderzoeksvragen op te stellen, zodat ik mijn vraagstuk kan uitbreiden en interessante vragen kan stellen hier naar.
-___
-
 Ik heb met mijn Support Group een mindmap gemaakt om erachter te komen wat er bij het thema 'Auto in de stad' komt kijken.  
 <img src="img/mindmap-1.jpg" alt="mindmap-1" width="1000px">
 <br />
@@ -12,21 +9,20 @@ Verder hebben we ook een mindmap gemaakt over welke stakeholders er zijn.
 
 
 ## Onderzoeksvragen
-1. Hoe is het parkeren voor elektrische auto's in de stad met betrekking tot avondtijden (en de misschien komende 'avondklok' #corona)? / Wat is de ideale plek in de stad om te wonen als bestuurder van een elektrische auto? / Hoe ziet de parkeermogelijkheid voor elektrische autos in Nl eruit?
+1. Wat is de ideale plek in de stad om te wonen als bestuurder van een elektrische auto? 
 
 2. Welke plekken kan je het best je dure auto zetten als we kijken naar de criminaliteitscijfers?
 
 3. Is deze parkeerplaats toegankelijk voor mensen met rolstoel en moeten zij dan meer of minder betalen?
 
 ### Keuze onderzoeksvraag
-_[Gekozen onderzoeksvraag]_  
+_Wat is de ideale plek in de stad om te wonen als bestuurder van een elektrische auto?_  
 
 Ik ben er zeker van dat mijn keuze uitgaat naar onderzoeksvraag nummer 1. Waarom? Omdat ik de ontwikkeling van elektrische auto's erg interessant vindt en ik zie dat het best lastig is om elektrische auto's in de samenleving te wrijven. Hoewel deze auto's alleen maar beter zijn voor het milieu omdat ze geen emissiegassen vrijlaten, worden er toch nog steeds niet veel elektrische auto's verkocht. Daarbij vind ik het ook erg interessant hoe de samenleving en gemeentes omgaan met 'ruimte maken' voor de elektrische bestuurders. Is er wel plek voor elektrische bestuurders en kunnen zij dan wel hun auto opladen in zo'n drukke stad en waar dan? Je merkt dat dit onderwerp veel vragen bij mij oplevert. Daarom weet ik dat dit een goede keuze is om mee door te gaan.
 
 ### Mijn assumpties bij de onderzoeksvraag
-- Ik denk dat het voor bestuurders van elektrische auto's in de stad het erg moeilijk wordt gemaakt. Ik denk als je meer in het centrum woont, dat je dan meer parkeergebieden hebt met oplaadpunten dan dat je verder van het centrum vandaan woont.
+Ik denk dat het voor bestuurders van elektrische auto's in de stad het erg moeilijk wordt gemaakt. Ik denk als je meer in het centrum woont, dat je dan meer parkeergebieden hebt met oplaadpunten dan dat je verder van het centrum vandaan woont.
 
-- In de avond zal het drukker op de parkeergebieden **voor elektrische bestuurders** zijn, omdat dan iedereen zijn auto wil opladen.
 ___
 ## Deelvragen bij onderzoeksvraag 1
 1. Wanneer is het druk in de parkeergebieden (op parkeerterreinen/in parkeergarages)?
