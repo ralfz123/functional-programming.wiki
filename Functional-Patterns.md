@@ -11,20 +11,51 @@ Deze patterns zijn erg handig om data mee op te schonen en te filteren. Ze kunne
 ### receive data (fetch)
 Allereerst om data van de API te 'fetchen', wil ik een promise gebruiken, omdat je met de `fetch()` methode ook een promise terugkrijgt. Ik handel dit dan af met een `.then` en `.catch`. Dit is een vorm van synchronous programming.
 
+###### Code
+
 ```javascript
-fetch(chargingPointsData)
+const endpointOne = 'https://opendata.rdw.nl/resource/b3us-f26s.json'; // API endpoint - Charging Points (dataset 1)
+
+fetch(endpointOne)
     .then(res => res.json()) // Translates to JSON format
     .then(data => console.log("Data is:", data)) // Logging the retrieved data
     .catch(error => console.log('ERROR')) // Catches and shows an error when it's occurring
 ```
 
-Maar om asynchronous programming toe te passen, wat eigenlijk wel hoort bij de `fetch()` methode, zal ik gebruik moeten maken van async await. Hierbij start een functie terwijl een andere functie nog bezig is. Syntax Sugar bovenop promises.
+Maar om asynchronous programming toe te passen, wat eigenlijk wel hoort bij de `fetch()` methode, zal ik gebruik moeten maken van `async await`. Hierbij start een functie terwijl een andere functie nog bezig is. Er komt zoals [Danny](https://github.com//dandevri) zou zeggen 'Syntax Sugar' bovenop de promises.
 
-Code:
+###### Code
 ```javascript
 const endpointOne = 'https://opendata.rdw.nl/resource/b3us-f26s.json'; // API endpoint - Charging Points (dataset 1)
 const columnSelected = 'areaid';
 
+// Fetching data - API
+fetchingData(endpointOne)
+  .then((dataRDW) => {
+          console.log(dataRDW) 
+  })
+
+// Receiving data using fetch()
+async function fetchingData(url) {
+  try {
+    const response = await fetch(url); // Waits till the data is fetched
+    const data = await response.json(); // Waits till the data is formatted to JSON
+    return data; // Returns the JSON data
+  } catch {
+    console.log(err); // Catches and shows an error when it's occurring
+  }
+}
+```
+
+Ik vind deze code wel veel gemakkelijker (lezen) en het is overzichtelijker, omdat de functie nu uit elkaar is gehaald en in meerdere functies is opgeschreven. Daarom heb ik de `fetchingData` function in async geschreven.
+
+
+
+#### Filter data
+De `.map()` methode maakt een nieuw array aan met een unieke key. De key wordt meegegeven als tweede parameter aan de functie. Hij returnt de waarden in de console.log.
+
+###### Code
+```javascript
 // Fetching data - API
 fetchingData(endpointOne)
   .then((dataRDW) => {
@@ -45,11 +76,12 @@ async function fetchingData(url) {
   }
 }
 
-// Make a new Array based on an unique key
+// Filter data - Make a new Array based on an unique key
 function newDataArray(dataArray, key) { 
   return dataArray.map((item) => item[key]);
 }
 ```
+
 
 ### using data (.then)
 
@@ -60,7 +92,7 @@ Shoutout to [Victor](https://github.com/BVictorB) en [Laurens](https://github.co
 De dataset is van een andere API endpoint (NPR)en hiermee kun je data ophalen die overeenkomt met de datasets van de RDW, maar die nog meer data toevoegt. Met het stukje code kun je de `staticDataUrl` van alle 7942 entries ophalen, waardoor je door middel van `.map()` of `.filter()` bepaalde stukken data (bv. capacity) op kunt halen.
 
 
-Stukje code waarover het hier gaat:
+###### Code
 ```javascript
 console.log("geladen", d3)
 //We need this proxy becuse our resource service hasn't allows cross origin requests explicitly
