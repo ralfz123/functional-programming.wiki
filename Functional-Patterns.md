@@ -22,6 +22,11 @@ Maar om asynchronous programming toe te passen, wat eigenlijk wel hoort bij de `
 
 ### using data (.then)
 
+
+### Datasets combineren dmv NPR
+Shoutout to [Victor](https://github.com/BVictorB) voor dit stukje code en uitvinding. 
+https://npropendata.rdw.nl/parkingdata/v2/
+
 ## Bij alles over het 'proces' hebben 
 - Wat vond ik goed/slecht gaan?
 - Wat heb ik veranderd?
