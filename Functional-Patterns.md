@@ -18,7 +18,7 @@ fetch(chargingPointsData)
     .catch(error => console.log('ERROR')) // Catches and shows an error when it's occurring
 ```
 
-Maar om asynchronous programming toe te passen, wat eigenlijk wel hoort bij de `fetch()` methode, zal ik gebruik moeten maken van async await. Hierbij start een functie terwijl een andere functie nog bezig is.
+Maar om asynchronous programming toe te passen, wat eigenlijk wel hoort bij de `fetch()` methode, zal ik gebruik moeten maken van async await. Hierbij start een functie terwijl een andere functie nog bezig is. Syntax Sugar bovenop promises.
 
 ### using data (.then)
 
@@ -27,6 +27,11 @@ Maar om asynchronous programming toe te passen, wat eigenlijk wel hoort bij de `
 Shoutout to [Victor](https://github.com/BVictorB) voor dit stukje code en uitvinding. 
 https://npropendata.rdw.nl/parkingdata/v2/
 
+
+
+
+Async await > kan geen 6 calls. Syntax Sugar bovenop promises.
+Promise.all() kan beter omgeaan met error handling, geeft allemaal in 1x error ipv async await dat doet. Daarbij weet je nooit welke promise een error heeft. 
 ## Bij alles over het 'proces' hebben 
 - Wat vond ik goed/slecht gaan?
 - Wat heb ik veranderd?
