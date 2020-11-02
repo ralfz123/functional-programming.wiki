@@ -81,6 +81,15 @@ Dit is een eerste schets van hoe ik het ongeveer wil hebben. Het is een soort ka
 
 <img src="img/sketch_v1.jpg" width="600px">
 
+### Visualisatie vormen:
+- Map
+- Bubble plot
+
+### Bronnen waar ik wat aan kan hebben:
+- https://bl.ocks.org/
+- https://www.d3indepth.com/
+- https://www.d3-graph-gallery.com/index.html
+
 <!-- ### Feedback van [Laurens](https://github.com/Razpudding) op de onderzoeksvragen:
 Goede vragen! "Welke pekken kan je het best je dure auto zetten als we kijken naar de criminaliteitscijfers?" is wel tricky hoor. Paar punten: 1. Misschien worden dure auto's sowieso meer gejat dus als je die bij elkaar zet... 2. Dure auto's zijn vaker tegen diefstal verzekerd dan goedkope dus vooral mensen met goedkope auto's zijn bang dat ie gestolen wordt. 3. In wijken waar dure auto's staan is de criminaliteit vaak lager door allerlei socio-economische effecten (bijv. als je rijk genoeg bent om een dure auto te rijden hoef je wss niet te stelen om aan geld voor eten te komen) -->
 
