@@ -20,6 +20,37 @@ fetch(chargingPointsData)
 
 Maar om asynchronous programming toe te passen, wat eigenlijk wel hoort bij de `fetch()` methode, zal ik gebruik moeten maken van async await. Hierbij start een functie terwijl een andere functie nog bezig is. Syntax Sugar bovenop promises.
 
+Code:
+```javascript
+const endpointOne = 'https://opendata.rdw.nl/resource/b3us-f26s.json'; // API endpoint - Charging Points (dataset 1)
+const columnSelected = 'areaid';
+
+// Fetching data - API
+fetchingData(endpointOne)
+  .then((dataRDW) => {
+    const getAreaIdArray = newDataArray(dataRDW, columnSelected);
+    const getCapacityArray = newDataArray(dataRDW, 'capacity');
+    console.log("AreaId is:", getAreaIdArray);
+    console.log("Charging Capacity is:", getCapacityArray);
+  })
+
+// Receiving data using fetch()
+async function fetchingData(url) {
+  try {
+    const response = await fetch(url); // Waits till the data is fetched
+    const data = await response.json(); // Waits till the data is formatted to JSON
+    return data; // Returns the JSON data
+  } catch {
+    console.log(err); // Catches and shows an error when it's occurring
+  }
+}
+
+// Make a new Array based on an unique key
+function newDataArray(dataArray, key) { 
+  return dataArray.map((item) => item[key]);
+}
+```
+
 ### using data (.then)
 
 
