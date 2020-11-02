@@ -24,14 +24,18 @@ Maar om asynchronous programming toe te passen, wat eigenlijk wel hoort bij de `
 
 
 ### Datasets combineren dmv NPR
-Shoutout to [Victor](https://github.com/BVictorB) voor dit stukje code en uitvinding. 
-https://npropendata.rdw.nl/parkingdata/v2/
+https://npropendata.rdw.nl/parkingdata/v2/   
+Shoutout to [Victor](https://github.com/BVictorB) en [Laurens](https://github.com/razpudding) voor dit stukje code en uitvinding. 
+De dataset is van een andere API endpoint (NPR)en hiermee kun je data ophalen die overeenkomt met de datasets van de RDW, maar die nog meer data toevoegt. Met het stukje code kun je de `staticDataUrl` van alle 7942 entries ophalen, waardoor je door middel van `.map()` of `.filter()` bepaalde stukken data (bv. capacity) op kunt halen.
 
 
 
 
-Async await > kan geen 6 calls. Syntax Sugar bovenop promises.
-Promise.all() kan beter omgeaan met error handling, geeft allemaal in 1x error ipv async await dat doet. Daarbij weet je nooit welke promise een error heeft. 
+#### Verschil `Async Await` vs `Promise.all()` bij fetching
+`Async await` --> kan geen 6 calls. Syntax Sugar bovenop promises.  
+`Promise.all()` kan beter omgaan met error handling, geeft allemaal in 1 keer de error ipv async await dat doet. Bij `async await` namelijk weet je nooit welke promise een error heeft gegeven. 
+
+
 ## Bij alles over het 'proces' hebben 
 - Wat vond ik goed/slecht gaan?
 - Wat heb ik veranderd?
