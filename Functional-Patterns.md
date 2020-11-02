@@ -7,8 +7,20 @@ Deze patterns zijn erg handig om data mee op te schonen en te filteren. Ze kunne
 👉 [Hier](https://github.com/ralfz123/functional-programming/wiki/Clean-&-Filter-data#transform-data) heb ik het transformeren van data gebruikt.
 
 ## Collecting data
-- receive data (fetch)
-- using data (.then)
+
+### receive data (fetch)
+Allereerst om data van de API te 'fetchen', wil ik een promise gebruiken, omdat je met de `fetch()` methode ook een promise terugkrijgt. Ik handel dit dan af met een `.then` en `.catch`. Dit is een vorm van synchronous programming.
+
+```javascript
+fetch(chargingPointsData)
+    .then(res => res.json()) // Translates to JSON format
+    .then(data => console.log("Data is:", data)) // Logging the retrieved data
+    .catch(error => console.log('ERROR')) // Catches and shows an error when it's occurring
+```
+
+Maar om asynchronous programming toe te passen, wat eigenlijk wel hoort bij de `fetch()` methode, zal ik gebruik moeten maken van async await. Hierbij start een functie terwijl een andere functie nog bezig is.
+
+### using data (.then)
 
 ## Bij alles over het 'proces' hebben 
 - Wat vond ik goed/slecht gaan?
