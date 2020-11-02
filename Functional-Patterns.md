@@ -29,7 +29,53 @@ Shoutout to [Victor](https://github.com/BVictorB) en [Laurens](https://github.co
 De dataset is van een andere API endpoint (NPR)en hiermee kun je data ophalen die overeenkomt met de datasets van de RDW, maar die nog meer data toevoegt. Met het stukje code kun je de `staticDataUrl` van alle 7942 entries ophalen, waardoor je door middel van `.map()` of `.filter()` bepaalde stukken data (bv. capacity) op kunt halen.
 
 
+Stukje code waarover het hier gaat:
+```javascript
+console.log("geladen", d3)
+//We need this proxy becuse our resource service hasn't allows cross origin requests explicitly
+const proxyUrl = 'https://cors-anywhere.herokuapp.com/'
+const overviewUrl = 'https://npropendata.rdw.nl/parkingdata/v2/'
+const dataSource1 = 'https://npropendata.rdw.nl//parkingdata/v2/static/1208d277-9367-4c5b-8d90-611afaf92086'
+const dataSource2 = 'https://npropendata.rdw.nl//parkingdata/v2/static/fc749565-1fe9-42f0-920a-3b4e718d62f9'
 
+const parkingLocationsOverview = d3.json(proxyUrl + overviewUrl)
+	.then(locationsOverview => {
+    console.log("locationsoverview", locationsOverview)
+    //Let's continue with just 10 items
+    //Why do you think I won't use splice here?
+		const allParkingLocations = locationsOverview.ParkingFacilities
+    const selection = locationsOverview.ParkingFacilities.slice(0,10)
+    console.log("firstTen", selection)
+    const firstTenIDs = selection.map(parkingLocation => parkingLocation.identifier)
+    console.log(allParkingLocations)
+    const allAmsterdamLocations = allParkingLocations.filter(parkingLocation =>	{
+      if (!parkingLocation.name) return false
+      parkingLocation.name.includes('Amsterdam')
+    })
+    console.log(allAmsterdamLocations)
+  })
+
+//Let's get the first bit of data
+const data1 = d3.json(proxyUrl + dataSource1)
+	.then(data => {
+    //If we don't return the data, the promise will resolve to undefined!
+    return data
+})
+
+//Let's get the second bit of data
+const data2 = d3.json(proxyUrl + dataSource2)
+	.then(data => {
+ 		return data
+})
+
+//How can we combine this data?
+//We first need to wait for both pieces
+Promise.all([data1, data2])
+  .then(results => { 
+  	console.log(results)
+  	//d3 ga visualiseren
+})
+```
 
 #### Verschil `Async Await` vs `Promise.all()` bij fetching
 `Async await` --> kan geen 6 calls. Syntax Sugar bovenop promises.  
