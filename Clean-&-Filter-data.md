@@ -47,7 +47,8 @@ const uniqueAnswers = myData.map(answer => answer[kolomNaam])
 
 console.log("Unique answers are:", uniqueAnswers)
 ```
-
+## Proces
+Ik snap nu veel beter hoe map werkt en hoe je het kunt toepassen en in welke context.
 ___
 
 ### Filter een lijst met correct ingevoerde namen (zonder viezigheid)
