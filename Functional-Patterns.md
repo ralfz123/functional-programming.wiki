@@ -27,7 +27,7 @@ Maar om asynchronous programming toe te passen, wat eigenlijk wel hoort bij de `
 ###### Code
 ```javascript
 const endpointOne = 'https://opendata.rdw.nl/resource/b3us-f26s.json'; // API endpoint - Charging Points (dataset 1)
-const columnSelected = 'areaid';
+const selectedColumn = 'areaid';
 
 // Fetching data - API
 fetchingData(endpointOne)
@@ -59,7 +59,7 @@ De `.map()` methode maakt een nieuw array aan met een unieke key. De key wordt m
 // Fetching data - API
 fetchingData(endpointOne)
   .then((dataRDW) => {
-    const getAreaIdArray = newDataArray(dataRDW, columnSelected);
+    const getAreaIdArray = newDataArray(dataRDW, selectedColumn);
     const getCapacityArray = newDataArray(dataRDW, 'capacity');
     console.log("AreaId is:", getAreaIdArray);
     console.log("Charging Capacity is:", getCapacityArray);
