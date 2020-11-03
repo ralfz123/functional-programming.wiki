@@ -82,6 +82,26 @@ function newDataArray(dataArray, key) {
 }
 ```
 
+Ik heb nu een stukje code geschreven, samen met [Sam de Kanter](https://github.com/Vuurvos1) (shoutout to you!), waardoor alle items per object van een unieke key (variabele) naar nummer (`Number()`) worden getransformeerd. Hierbij wordt ook gekeken of de waarden niet gelijk aan of onder de 0 zijn, anders worden deze waarden 'undefined'. De reden hiervoor, is omdat het bij deze functie vooral gaat over de capaciteit van een parkeergebied. Die kan niet gelijk aan 0 zijn en al helemaal niet negatief. Daarom heb ik ervoor gekozen dat deze waarden getransformeerd worden naar `null`.
+
+###### Code
+```javascript
+// Filter and transform data - Make a new Array based on an unique key and checks if value is correct
+function newDataArray(dataArray, key) {
+   return dataArray.map((item) => {
+	item[key] = Number(item[key]); // Makes all items from unique key a NUMBER type.
+
+	if (item[key] <= 0) { // When item is lower than or equal to 0, return null
+		console.log('Negative or zero value');
+		return null;
+	} else {
+		return item[key];
+	}
+});
+}
+
+```
+
 
 ### using data (.then)
 
