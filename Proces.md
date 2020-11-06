@@ -18,6 +18,31 @@ Hoewel ik uiteindelijk een best logische onderzoeksvraag heb, was dat proces er 
 _[Bron afbeelding](https://nl.m.wikipedia.org/wiki/Bestand:Volkskrant.svg)_
 
 
+### Gesprek met Laurens 06/11/2020
+- Geo punten binnen bereik stad (Adam)
+- Per dag 10 keer doanodne waar is het druk en surft
+
+
+10x per dag API leegtrekken, opslaan met de tijd:
+- Waar zijn alle plekken bezet ?
+- Waar zijn alle plekken rustig ?
+- Patroon vinden
+<br />
+<br />
+
+- Beschikbaarheid groen > groener op vrijdag oplaadpalen.nl —> Praktijk laat wat anders zien dan wat de site zegt. Bijvoorbeeld: Overdag super druk en bezet, maar praktijk (API) laat zien dat het rustig is.
+
+RDW: laat oplaadplekken zijn.
+
+####Frontend Applications
+
+Laadpalen dataset.
+
+- Hoeveel laadpalen zijn er bijgekomen in de afgelopen 20 jaar?
+- Als je zoomt ; hoe zit het dan met de losse oplaadpunten (bij huizen)?
+- Je kan vergeten dat je aankomende jaren je elektrische auto kunt opladen in de wijk, of je moet een laadpaal voor de deur laten zetten.
+
+
 ## Wat heb ik geleerd?
 
 #### Functional Programming
