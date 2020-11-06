@@ -85,17 +85,12 @@ Dit is een eerste schets van hoe ik het ongeveer wil hebben. Het is een soort ka
 
 #### Schets 2
 ##### Bubble plot map
-Interessant om te zien waar alle laadpalen zich bevinden.
+Interessant om te zien waar alle laadpalen zich bevinden.  
+
 <img src="img/sketch_v2.jpg" width="400px">
 
 
-#### Schets 3
-##### x Bubble plot map
-Interessant om te zien waar alle laadpalen zich bevinden.
-
-<img src="img/sketch_v3.jpg" width="400px">
-
-#### Schets/idee 4
+#### Schets/idee 3
 ##### Isoline map
 Interessant om te zien welke regio's/gebieden laadpalen bevatten. Zo kun je de _dichtheid_ van de regio's bepalen.
 <img src="img/sketch_v4.jpg" width="400px">
