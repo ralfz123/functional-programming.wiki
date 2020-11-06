@@ -67,6 +67,7 @@ _____
 
 ____
 _Data die ik nodig heb en nog moet opzoeken in de datasets:_
+- Inwoners aantal.
 - Open en sluittijden parkeergebied.
 - Wat kost het per uur/dag/week/maand/jaar?
 - Abonnement?
@@ -76,25 +77,45 @@ _Datasets die misschien nog handig zijn:_
 * [PARKEERADRES](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKEERADRES/ygq4-hh5q/data)
 ____
 
-## Schets
+## Schetsen/ideeën
+#### Schets 1
 Dit is een eerste schets van hoe ik het ongeveer wil hebben. Het is een soort kaart van Amsterdam met daarin allerlei interactieve datavisualisaties. Misschien komen er ook nog [Symbol Maps](https://academy.datawrapper.de/article/114-how-to-create-a-symbol-map-in-datawrapper) in, zodat je bepaalde verhoudingen ziet van laadpalen in de stad.
 
-<img src="img/sketch_v1.jpg" width="600px">
+<img src="img/sketch_v1.jpg" width="400px">
+
+#### Schets 2
+##### Bubble plot map
+Interessant om te zien waar alle laadpalen zich bevinden.
+<img src="img/sketch_v2.jpg" width="400px">
+
+
+#### Schets 3
+##### x Bubble plot map
+Interessant om te zien waar alle laadpalen zich bevinden.
+
+<img src="img/sketch_v3.jpg" width="400px">
+
+#### Schets/idee 4
+##### Isoline map
+Interessant om te zien welke regio's/gebieden laadpalen bevatten. Zo kun je de _dichtheid_ van de regio's bepalen.
+<img src="img/sketch_v4.jpg" width="400px">
+
+
+[_Bron idee_](https://legacy.lib.utexas.edu/maps/europe/netherlands_pop_1970.jpg)
 
 ### Visualisatie vormen:
 - Map
-- Bubble plot
+- Bubble plot (gaat mijn voorkeur zeer erg naar uit)
 
 ### Bronnen waar ik wat aan kan hebben:
 - https://bl.ocks.org/
 - https://www.d3indepth.com/
 - https://www.d3-graph-gallery.com/index.html
+- https://datavizproject.com/
+- https://datavizcatalogue.com/
 
 <!-- ### Feedback van [Laurens](https://github.com/Razpudding) op de onderzoeksvragen:
 Goede vragen! "Welke pekken kan je het best je dure auto zetten als we kijken naar de criminaliteitscijfers?" is wel tricky hoor. Paar punten: 1. Misschien worden dure auto's sowieso meer gejat dus als je die bij elkaar zet... 2. Dure auto's zijn vaker tegen diefstal verzekerd dan goedkope dus vooral mensen met goedkope auto's zijn bang dat ie gestolen wordt. 3. In wijken waar dure auto's staan is de criminaliteit vaak lager door allerlei socio-economische effecten (bijv. als je rijk genoeg bent om een dure auto te rijden hoef je wss niet te stelen om aan geld voor eten te komen) -->
 
-### Wat heb ik geleerd?
-Ik vond het een moeilijk en pittig project, omdat we in een razend tempo stof kregen uitgelegd. Echter vond ik het wel super interessant om alles aangeleerd te krijgen. Zo heb ik geleerd om:
-* Vieze, smerige en naughty data op te schonen, zodat je data overhoudt waar je wèl iets mee kan.
-* Vanuit een andere hoek te kijken naar de dataset en het onderwerp van de opdracht, en op basis daarvan een aantal sterke onderzoeksvragen bedenken.
+
 
