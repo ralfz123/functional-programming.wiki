@@ -17,6 +17,8 @@ Verder hebben we ook een mindmap gemaakt over welke stakeholders er zijn.
 
 ### Keuze onderzoeksvraag
 _Wat is de ideale plek in de stad om te wonen als bestuurder van een elektrische auto?_  
+of
+**_Waar en wanneer kun je het best je auto laden?_**
 
 Ik ben er zeker van dat mijn keuze uitgaat naar onderzoeksvraag nummer 1. Waarom? Omdat ik de ontwikkeling van elektrische auto's erg interessant vindt en ik zie dat het best lastig is om elektrische auto's in de samenleving te wrijven. Hoewel deze auto's alleen maar beter zijn voor het milieu omdat ze geen emissiegassen vrijlaten, worden er toch nog steeds niet veel elektrische auto's verkocht. Daarbij vind ik het ook erg interessant hoe de samenleving en gemeentes omgaan met 'ruimte maken' voor de elektrische bestuurders. Is er wel plek voor elektrische bestuurders en kunnen zij dan wel hun auto opladen in zo'n drukke stad en waar dan? Je merkt dat dit onderwerp veel vragen bij mij oplevert. Daarom weet ik dat dit een goede keuze is om mee door te gaan.
 
