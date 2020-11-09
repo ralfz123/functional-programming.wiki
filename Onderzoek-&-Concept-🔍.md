@@ -71,12 +71,14 @@ ____
 _Data die ik nodig heb en nog moet opzoeken in de datasets:_
 - Inwoners aantal.
 - Open en sluittijden parkeergebied.
-- Wat kost het per uur/dag/week/maand/jaar?
-- Abonnement?
-- Tijdperiode reserveren?
 
 _Datasets die misschien nog handig zijn:_
 * [PARKEERADRES](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKEERADRES/ygq4-hh5q/data)
+
+_Interessante datavariabelen:_
+- Wat kost het per uur/dag/week/maand/jaar?
+- Abonnement?
+- Tijdperiode reserveren?
 ____
 
 ## Schetsen/ideeën
