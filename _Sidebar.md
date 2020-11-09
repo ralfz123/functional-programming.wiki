@@ -8,7 +8,7 @@ ___
 ### Project
 - [Debriefing](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
 - [Eerste inzichten](https://github.com/ralfz123/functional-programming/wiki/Eerste-inzichten)
-- [Onderzoek & Concept](https://github.com/ralfz123/functional-programming/wiki/Onderzoek-%F0%9F%94%8D)
+- [Onderzoek & Concept](https://github.com/ralfz123/functional-programming/wiki/Onderzoek-&-Concept-%F0%9F%94%8D)
 - [API's](https://github.com/ralfz123/functional-programming/wiki/API's-%F0%9F%90%92)
 ___
 ### Bonus
