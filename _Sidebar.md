@@ -3,7 +3,6 @@ ___
 ### Documentatie
 - [Wat is Functional Programming?](https://github.com/ralfz123/functional-programming/wiki/Wat-is-Functional-Programming%3F)
 - [Functional Patterns](https://github.com/ralfz123/functional-programming/wiki/Functional-Patterns)
-- [API's 🐒](https://github.com/ralfz123/functional-programming/wiki/API's-%F0%9F%90%92)
 ___
 ### Project
 - [Debriefing 📄](https://github.com/ralfz123/functional-programming/wiki/Debriefing)
