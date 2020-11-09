@@ -7,9 +7,9 @@ ___
 - [_Functional Patterns_](https://github.com/ralfz123/functional-programming/wiki/Functional-Patterns)
 
 ___
-**Week 2**
-- [_API's_](https://github.com/ralfz123/functional-programming/wiki/API's-%F0%9F%90%92)
+**Concept**
 - [_Onderzoek_](https://github.com/ralfz123/functional-programming/wiki/Onderzoek-%F0%9F%94%8D)
+- [_API's_](https://github.com/ralfz123/functional-programming/wiki/API's-%F0%9F%90%92)
 ___
 **Bonus**
 - [Feedback 👥](https://github.com/ralfz123/functional-programming/wiki/Feedback-%F0%9F%91%A5)
