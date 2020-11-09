@@ -19,9 +19,10 @@ _[Bron afbeelding](https://nl.m.wikipedia.org/wiki/Bestand:Volkskrant.svg)_
 
 
 ### Gesprek met Laurens 06/11/2020
-- Geo punten binnen bereik stad (Adam)
-- Per dag 10 keer doanodne waar is het druk en surft
+De feedback die ik gekregen heb van Laurens heb ik in punten hieronder opgeschreven:
 
+- Geo punten binnen bereik stad (Adam)
+- Per dag 10 keer API data downloaden waar is het druk en rustig
 
 10x per dag API leegtrekken, opslaan met de tijd:
 - Waar zijn alle plekken bezet ?
