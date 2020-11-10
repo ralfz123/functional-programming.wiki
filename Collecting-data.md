@@ -92,10 +92,6 @@ function newDataArray(dataArray, key) {
 
 ```
 
-
-### using data (.then)
-
-
 ### Datasets combineren dmv NPR
 https://npropendata.rdw.nl/parkingdata/v2/   
 Shoutout to [Victor](https://github.com/BVictorB) en [Laurens](https://github.com/razpudding) voor dit stukje code en uitvinding. 
