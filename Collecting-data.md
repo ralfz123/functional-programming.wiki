@@ -1,6 +1,4 @@
-## Collecting data
-
-### receive data (fetch)
+### Receive data (fetch)
 Allereerst om data van de API te 'fetchen', wil ik een promise gebruiken, omdat je met de `fetch()` methode ook een promise terugkrijgt. Ik handel dit dan af met een `.then` en `.catch`. Dit is een vorm van synchronous programming.
 
 ###### Code
@@ -151,3 +149,9 @@ Promise.all([data1, data2])
   	//d3 ga visualiseren
 })
 ```
+
+
+#### Verschil `Async Await` vs `Promise.all()` bij fetching
+`Async await` --> kan geen 6 calls. Syntax Sugar bovenop promises.   
+`Promise.all()` kan beter omgaan met error handling, geeft allemaal in 1 keer de error ipv async await dat doet. 
+ Bij `async await` namelijk weet je nooit welke promise een error heeft gegeven. 
