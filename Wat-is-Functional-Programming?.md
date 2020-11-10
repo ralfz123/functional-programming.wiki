@@ -1,6 +1,6 @@
 **Functional Programmming** (ook wel FP) is het proces van het bouwen van software door pure functies samen te stellen. Hiermee kan je (web-)applicaties bouwen die erg functioneel kunnen zijn in allerlei contexten. Bovendien is FP een term en tegelijk omgeving waarin je als designer/developer denkt en codeert de termen van functies.
 
-- [Impure/pure functies](https://github.com/ralfz123/functional-programming/wiki/Wat-is-Functional-Programming%3F/#impurepure-functies)
+- [Impure/pure functies](https://github.com/ralfz123/functional-programming/wiki/Wat-is-Functional-Programming%3F#impurepure-functies)
 - [Immutability/Mutability](https://github.com/ralfz123/functional-programming/wiki/Wat-is-Functional-Programming%3F#immutabilitymutability)
 - [Higher Order functions](https://github.com/ralfz123/functional-programming/wiki/Wat-is-Functional-Programming%3F#higher-order-functions)
 ***
