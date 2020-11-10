@@ -7,8 +7,3 @@ Deze patterns zijn erg handig om data mee op te schonen en te filteren. Ze kunne
 👉 _[Hier](https://github.com/ralfz123/functional-programming/wiki/Clean-&-Filter-data#transform-data)_ heb ik het transformeren van data gebruikt.
 
 👉 _[Hier](https://github.com/ralfz123/functional-programming/wiki/Collecting-data)_ heb ik het verzamelen van data uitgelegd.
-
-
-## Bij alles over het 'proces' hebben 
-- Wat vond ik goed/slecht gaan?
-- Wat heb ik veranderd?
