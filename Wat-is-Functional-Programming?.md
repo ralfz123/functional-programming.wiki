@@ -2,7 +2,7 @@
 
 - [Impure/pure functies](https://github.com/ralfz123/functional-programming/wiki/Wat-is-Functional-Programming%3F/#impurepure-functies)
 - [Immutability/Mutability](https://github.com/ralfz123/functional-programming/wiki/Wat-is-Functional-Programming%3F#immutabilitymutability)
-- [Higher Order functions](https://github.com/ralfz123/functional-programming/wiki/Wat-is-Functional-Programming%3F/#higher-order-functions)
+- [Higher Order functions](https://github.com/ralfz123/functional-programming/wiki/Wat-is-Functional-Programming%3F#higher-order-functions)
 ***
 
 ### Impure/pure functies
