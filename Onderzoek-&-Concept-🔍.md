@@ -68,9 +68,9 @@ _____
 - `ChargingPointCapacity` - Dit geeft het aantal plaatsen binnen een parkeergebied aan dat is voorzien van een oplaadpunt voor elektrische voertuigen. Dit heb ik nodig om erachter te komen welke parkeergebieden de meeste hebben.  
 
 ____
-
-Data van Oplaadpalen.nl heb ik getracked, 10 keer per dag elk uur, vanaf 08:00uur tot en met 17:00u (20:00u).
-Deze data weergeeft het aantal parkeerplaatsen op een parkeergebied *dat nog beschikbaar/vrij is**. Van dat aantal geef het aan of er ook laadpunten aanwezig zijn.
+#### Oplaadpalen.nl Data
+Data van Oplaadpalen.nl heb ik getracked, 10 keer per dag elk uur, vanaf 08:00uur tot en met 17:00u (20:00u).  
+Deze data weergeeft het aantal laadpalen op een parkeergebied **dat nog beschikbaar/vrij is** (=`available`) en hoeveel er **aan het laden zijn** (=`charging`). 
 
 _Data die ik nodig heb en nog moet opzoeken in de datasets:_
 - Inwoners aantal.
