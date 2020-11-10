@@ -37,8 +37,7 @@ async function fetchingData(url) {
 }
 ```
 
-Ik vind deze code wel veel gemakkelijker (lezen) en het is overzichtelijker, omdat de functie nu uit elkaar is gehaald en in meerdere functies is opgeschreven. Daarom heb ik de `fetchingData` function in async geschreven.
-
+Ik vind deze code wel veel gemakkelijker (lezen) en het is overzichtelijker, omdat de functie nu uit elkaar is gehaald en in meerdere functies is opgeschreven. Daarom heb ik de `fetchingData` function in async geschreven. Je kan er natuurlijk voor kiezen om geen `async await` te gebruiken, omdat dit niet de enige manier is, maar het is wel een manier waardoor je code overzichtelijker wordt en begrijpbaarder voor andere developers.
 
 
 #### Filter data
