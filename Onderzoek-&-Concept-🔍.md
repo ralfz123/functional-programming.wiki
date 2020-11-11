@@ -69,8 +69,8 @@ _____
 
 ____
 #### Oplaadpalen.nl Data
-Data van Oplaadpalen.nl heb ik getracked, 10 keer per dag elk uur, vanaf 08:00uur tot en met 17:00u (20:00u).  
-Deze data weergeeft het aantal laadpalen op een parkeergebied **dat nog beschikbaar/vrij is** (=`available`) en hoeveel er **aan het laden zijn** (=`charging`). 
+De data van Oplaadpalen.nl heb ik getracked, 12 keer per dag, 1 keer per uur, vanaf 08:00uur tot en met 20:00u. Op die manier kan ik erachter komen of er een patroon zit in de beschikbaarheid van laadpalen tussen dag en avond.
+Deze data weergeeft het aantal laadpalen op een parkeergebied **dat nog beschikbaar/vrij is** (=`available`) en hoeveel er **aan het laden zijn** (=`charging`). De waardes van die twee variabelen opgeteld samen zijn het totale aantal laadpalen per parkeergebied.
 
 _Data die ik nodig heb en nog moet opzoeken in de datasets:_
 - Inwoners aantal.
