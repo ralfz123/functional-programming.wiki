@@ -1,3 +1,5 @@
+**NOTE**: Kijk voor de _geüpdatete_ versie van deze wiki [hier](https://github.com/ralfz123/frontend-data/wiki/intro).
+
 Welkom op mijn Functional Programming Wiki! 👋
 <p align="center">
 <img src="img/fp-meme.jpg" alt="d" width="300px" ">
